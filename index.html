@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Plov house</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Plov house</h1>
+    <nav>
+      <a href="index.html">Menu</a>
+      <a href="drinks.html">Drinks</a>
+      <a href="reserve.html">Reserve a Table</a>
+    </nav>
+  </header>
+
+  <main>
+    <p>Plov - rice, carrots, lamb. <span class="price">$12</span></p>
+    <img src="images/plov.jpg" width="400" alt="Plov: rice with carrots and lamb">
+    <p>Lagman - hand-pulled noodles. <span class="price">$15</span></p>
+    <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600" alt="Bowl of hand-pulled noodles" class="dish-photo">
+    <a href="drinks.html"> Drinks </a>
+
+    <section class="gallery">
+      <h2>Gallery</h2>
+      <div class="carousel">
+        <button type="button" class="carousel-btn prev" aria-label="Previous photo">&#10094;</button>
+        <div class="carousel-track">
+          <img src="images/plov.jpg" alt="Plov: rice with carrots and lamb" class="slide active">
+          <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600" alt="Bowl of hand-pulled noodles" class="slide">
+          <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600" alt="Green tea" class="slide">
+        </div>
+        <button type="button" class="carousel-btn next" aria-label="Next photo">&#10095;</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Plov House</p>
+  </footer>
+
+  <script src="carousel.js" defer></script>
+</body>
+
+</html>
